@@ -23,7 +23,7 @@ Statut actuel : `while (learning) {Tea++; bugs--; }`
 Crochet et tricot : je maîtrise déjà les boucles et les dépendances. 😄
 
 ### 📌 Projets
-🌿 Site WordPress pour *Les Pépites de Gee* · 💼 Portfolio en construction (404 bientôt corrigée)
+🌿 Site WordPress pour *Les Pépites de Gee* , Compteur simple avec les boutons + et -, 💼 Portfolio en construction (404 bientôt corrigée)
 
 ### 📫 Contact
 [LinkedIn](yasmine-adissa) · [Email](mailto:adissay29@gmail.com)
